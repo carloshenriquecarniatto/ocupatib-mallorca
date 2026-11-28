@@ -1,0 +1,2 @@
+{"ts": "2026-11-28T12:20:13", "kind": "decision", "text": "QA PWA: build temporário com Supabase fixture loopback; validar instalabilidade no Chromium completo via CDP.", "next": null, "tags": [], "branch": null, "commit": null}
+{"ts": "2026-11-28T12:20:25", "kind": "stop", "text": "QA preparado. Sintaxe e browser verificados.", "next": "Aguardar sinal da implementação e executar build isolado.", "tags": [], "branch": null, "commit": null}

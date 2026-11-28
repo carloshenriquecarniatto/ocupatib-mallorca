@@ -1,0 +1,12 @@
+name: painel
+role: Implementar o painel acessível de lotação
+scope:
+- app/**
+gates:
+- code
+done: Painel compila e trata dados ausentes e erros
+model: openai/gpt-5.2-codex
+temperature: null
+tools: []
+signature: ''
+lessons: []

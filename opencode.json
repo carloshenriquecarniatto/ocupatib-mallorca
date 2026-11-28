@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "supabase": {
+        "type": "remote",
+        "oauth": {
+          "redirect_uri": "http://127.0.0.1:19876/mcp/oauth/callback"
+        },
+        "url": "https://mcp.supabase.com/mcp?project_ref=cgwspkjilgvibouuptwp&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching%2Cfeedback%2Cnotebooks"
+      }
+    }
+  }
+}

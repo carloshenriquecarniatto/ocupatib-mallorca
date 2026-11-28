@@ -1,0 +1,15 @@
+name: dados
+role: Implementar dados colaborativos e autorização Supabase
+scope:
+- lib/**
+- supabase/**
+- .env.example
+gates:
+- code
+done: Migration aplica e leitura, inserção e atualização funcionam com privilégios
+  mínimos
+model: openai/gpt-6.2-astra
+temperature: null
+tools: []
+signature: ''
+lessons: []

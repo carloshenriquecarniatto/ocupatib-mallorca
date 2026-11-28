@@ -1,0 +1,12 @@
+name: qa
+role: Validar a experiência em dois navegadores e documentar evidências
+scope:
+- qa/**
+gates:
+- code
+done: Resultados reproduzíveis distinguem testes locais de Cloud
+model: openai/gpt-6.2-astra
+temperature: null
+tools: []
+signature: ''
+lessons: []
