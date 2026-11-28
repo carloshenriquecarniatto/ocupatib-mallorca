@@ -4,10 +4,9 @@ Objetivo: demostrar en vivo que un aviso de ocupación llega a la parada siguien
 
 ## Preparación (10 minutos antes)
 
-1. En el Mac, ejecutar `scripts/demo-two-devices.sh start`.
-2. Confirmar que ambos responden: `http://192.168.0.9:3000` (emisor) y `:3001` (receptor).
-3. Conectar ambos móviles a la **misma red Wi-Fi** y abrir cada URL.
-4. Idiomas sugeridos para la demo: emisor en Español, receptor en Mallorquí (muestra el soporte multilingüe).
+1. **Opción recomendada (pública, HTTPS):** abrir `https://ocupatib.apps.carniattolabs.com` en ambos dispositivos. Permite instalar la PWA durante la demo.
+2. **Opción en red local (dos instancias):** en el Mac, ejecutar `scripts/demo-two-devices.sh start` y abrir `http://192.168.0.9:3000` (emisor) y `http://192.168.0.9:3001` (receptor) en la misma red Wi-Fi.
+3. Idiomas sugeridos para la demo: emisor en Español, receptor en Mallorquí (muestra el soporte multilingüe).
 
 ## Guion (5 minutos)
 

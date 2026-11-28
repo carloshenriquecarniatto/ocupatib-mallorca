@@ -27,13 +27,21 @@ scripts/demo-two-devices.sh stop    # detener ambos
 
 Guion completo para presentar: [`docs/DEMO-ES.md`](docs/DEMO-ES.md).
 
-### Demo pública (URL temporal)
+## Demo pública (permanente)
+
+**https://ocupatib.apps.carniattolabs.com** — producción en el Docker del NAS (stack `ocupatib-mallorca`), expuesta por Pangolin de Carniatto Labs (site-resource `OcupaTIB Demo`, sitio NAS, destino `192.168.0.188:8300`). HTTPS válido: el navegador permite instalar la PWA.
+
+Para publicar una versión nueva: push en `main` y recrear el contenedor (el contenedor clona el repositorio al arrancar):
+
+```sh
+docker compose -p ocupatib-mallorca up -d --force-recreate
+```
+
+Túnel efímero alternativo (`*.trycloudflare.com`, caduca al detener el proceso):
 
 ```sh
 cloudflared tunnel --url http://192.168.0.9:3000 --no-autoupdate
 ```
-
-Imprime una URL pública `*.trycloudflare.com` con HTTPS. Es efímera: cambia en cada ejecución y caduca al detener el proceso. Al ser HTTPS, el navegador permite registrar el service worker e instalar la PWA.
 
 ## Ejecutar en desarrollo
 
