@@ -29,7 +29,7 @@ Guion completo para presentar: [`docs/DEMO-ES.md`](docs/DEMO-ES.md).
 
 ## Demo pública (permanente)
 
-**https://ocupatib.apps.carniattolabs.com** — producción en el Docker del NAS (stack `ocupatib-mallorca`), expuesta por Pangolin de Carniatto Labs (site-resource `OcupaTIB Demo`, sitio NAS, destino `192.168.0.188:8300`). HTTPS válido: el navegador permite instalar la PWA.
+**https://ocupatib.apps.carniattolabs.com** — producción en el Docker del NAS (stack `ocupatib-mallorca`), expuesta por Pangolin de Carniatto Labs: site-resource `OcupaTIB Demo` (sitio NAS, destino `192.168.0.188:8300`), **sin SSO, sin contraseña ni whitelist — acceso público anónimo**, igual que el Wiki. HTTPS válido: el navegador permite instalar la PWA.
 
 Para publicar una versión nueva: push en `main` y recrear el contenedor (el contenedor clona el repositorio al arrancar):
 
